@@ -3,167 +3,264 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Shi Qiu is an M.S. student at NYU Courant researching trustworthy LLMs and agentic systems: reliable evaluation, verifiable correction, and evidence-grounded decision-making.">
-  <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="Shi Qiu | NYU Courant">
-  <meta property="og:description" content="Trustworthy LLMs and agentic systems. Reliable evaluation, verifiable correction, and evidence-grounded decisions.">
+  <title>Shi Qiu · NYU Courant</title>
+  <meta name="description" content="Shi Qiu, computer science master’s student at NYU Courant. Interests in field robotics and environmental sensing. Hardware projects, machine learning research and publications.">
+  <meta name="theme-color" content="#fdfcf9">
+  <meta property="og:title" content="Shi Qiu · NYU Courant">
+  <meta property="og:description" content="I’m interested in field robotics and environmental sensing, especially on farms and at sea. Here are some things I’ve built and papers I’ve worked on.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://spongelovesorange.github.io/">
   <meta property="og:image" content="https://spongelovesorange.github.io/assets/shi-qiu.jpg">
+  <meta property="og:image:alt" content="Shi Qiu at an art museum">
   <link rel="canonical" href="https://spongelovesorange.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231b514b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='38' fill='white'%3EQ%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/style.css">
-  <link rel="stylesheet" href="assets/academic.css">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <script src="assets/theme.js"></script>
-  <script src="assets/site.js" defer></script>
-  <title>Shi Qiu | NYU Courant</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261221">
+  <script src="assets/site.js?v=20261221" defer></script>
 </head>
-<body>
+<body id="home">
   <a class="skip" href="#main">Skip to content</a>
-  <div class="layout" id="home">
-    <aside class="profile" aria-label="Profile and navigation">
-      <a class="portrait-link" href="assets/shi-qiu.jpg" aria-label="View photo of Shi Qiu"><img class="portrait" src="assets/shi-qiu.jpg" alt="Shi Qiu at an art museum" width="720" height="960" fetchpriority="high"></a>
-      <div class="profile-copy">
-        <p class="profile-name">Shi Qiu</p>
-        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden>
-      <!-- Lucide moon icon, ISC license; see assets/lucide-LICENSE. -->
-      <svg class="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-      <svg class="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2M20 12h2m-13.66 5.66-1.41 1.41m14.14-14.14-1.41 1.41"/></svg>
-        </button>
-        <p class="position">M.S. in Computer Science<br><span>NYU Courant</span></p>
-        <p class="location">New York, NY</p>
-        <a class="email" href="mailto:sq2335@nyu.edu">sq2335@nyu.edu</a>
-        <div class="social"><a href="https://github.com/spongelovesorange">GitHub</a><a href="https://openreview.net/profile?id=~Shi_Qiu7">OpenReview</a><a href="files/Shi_Qiu_CV.pdf">CV <span aria-hidden="true">&#8599;</span></a></div>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a href="#home" class="home" aria-label="Shi Qiu, back to top"><img src="assets/glider.svg" width="83" height="38" alt=""><span>Shi Qiu</span></a>
+      <nav aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#built">Hardware</a>
+        <a href="#publications"><span class="wide">Publications</span><span class="short">Papers</span></a>
+        <a href="#research">Software</a>
+        <a href="#background"><span class="wide">Background</span><span class="short">Bio</span></a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2M20 12h2m-15.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="about" aria-labelledby="name">
+      <h1 id="name">Shi Qiu</h1>
+      <a class="portrait" href="assets/shi-qiu.jpg" aria-label="View full portrait of Shi Qiu">
+        <img src="assets/shi-qiu.jpg" width="720" height="960" alt="Shi Qiu in a yellow jacket at an art museum" fetchpriority="high">
+      </a>
+      <div class="intro">
+        <p>I’m a master’s student in computer science at <a href="https://cs.nyu.edu/">NYU&nbsp;Courant</a>. I studied electrical engineering at <a href="https://www.xjtlu.edu.cn/en">XJTLU</a> in Suzhou.</p>
+        <p>I’m interested in <strong>field robotics and environmental sensing</strong>. I’d like to build instruments for robots that collect data at sea and on farms. Lately I’ve been thinking about where to put a reading on a map if the robot travels several meters before its sensor responds.</p>
+        <p>My <a href="#publications">machine learning research</a> so far has focused on recommender systems and power electronics. I plan to apply to PhD programs starting in fall 2028.</p>
       </div>
-      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#background">Background</a><a href="#honors">Honors</a><a href="#built">Things I've built</a></nav>
-    </aside>
-    <main id="main">
-      <section id="about" class="about"><div class="section-inner">
-      <div class="about-copy">
-        <h1>Hi, I'm Shi.</h1>
-        <p>I'm a first-year M.S. student in Computer Science at <a href="https://cs.nyu.edu/">NYU Courant</a>. My research focuses on <strong>trustworthy LLMs and agentic systems</strong>: evaluating them reliably, correcting them verifiably, and keeping their decisions grounded in evidence.</p>
-        <p>My work started in trustworthy recommender systems, including machine unlearning and counterfactual explanation, and has since moved to LLM agents, where I build benchmarks, verifiable repair methods, and auditable multi-agent workflows for engineering design.</p>
-        <p>Before NYU, I received my B.Eng. in Electrical Engineering from Xi'an Jiaotong-Liverpool University and worked as a research assistant with Prof. Fanfan Lin at the ZJU-UIUC Institute.</p>
-        <p class="phd-note">I'm applying for PhD programs for <strong>Fall 2028 entry</strong>.</p>
-      </div></div></section>
+      <div class="contacts">
+        <a href="mailto:sq2335@nyu.edu">sq2335@nyu.edu</a>
+        <a href="files/Shi_Qiu_CV.pdf?v=20261221" type="application/pdf">CV<span class="out" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/spongelovesorange">GitHub</a>
+        <a href="https://openreview.net/profile?id=~Shi_Qiu7">OpenReview</a>
+      </div>
+    </section>
 
-      <section id="publications"><div class="section-inner">
-        <div class="section-heading"><h2>Publications</h2><a href="files/Shi_Qiu_CV.pdf">Full CV <span aria-hidden="true">&#8599;</span></a></div>
-        <h3 class="group-heading">Published &amp; accepted</h3>
-        <ol class="papers">
-          <li class="paper">
-            <p class="venue">IRAI 2026 <span>Accepted</span></p>
-            <h4>PE-GPT 2.0: A Trustworthy Multi-Agent Design Framework for Power Converters</h4>
+    <section id="built" aria-labelledby="hardware-heading">
+      <h2 id="hardware-heading">Hardware</h2>
+      <article id="wastewater" class="build" data-gallery>
+        <a class="photo" href="assets/igem-prototypes.jpg" data-view aria-label="Enlarge the iGEM prototypes">
+          <img src="assets/igem-prototypes.jpg" width="1448" height="1086" alt="The 3D-printed housings, Arduino and wiring on my desk" decoding="async">
+        </a>
+        <div class="build-text">
+          <div class="byline"><h3>Ion sensing for water treatment</h3><span>iGEM · 2023</span></div>
+          <p>I taught myself SolidWorks to build these two pink prototypes for our iGEM team. In my first design, water passed through the filter once. By the third, I’d worked out how to circulate it back through the filter.</p>
+          <p>I 3D-printed the parts and worked on the Arduino code that controlled when to release the water based on ion sensor readings.</p>
+          <div class="links"><a href="https://2023.igem.wiki/xjtlu-china/hardware.html">Design notes</a><a href="assets/igem-prototypes.jpg">Workbench photo</a></div>
+        </div>
+        <details class="plans" id="drawings">
+          <summary>Drawings and CAD animations</summary>
+          <div id="design-gallery">
+            <figure><a data-view href="assets/hardware/hardware1.jpg"><img src="assets/hardware/hardware1.jpg" alt="First version flow-through column CAD drawing" loading="lazy"></a><figcaption>Version 1. Flow-through column.</figcaption></figure>
+            <figure><video controls muted loop playsinline preload="none" poster="assets/hardware/hardware-for-heavy-metal-poster.jpg" aria-label="Heavy-metal adsorption device animation"><source src="assets/hardware/hardware-for-heavy-metal.mp4" type="video/mp4"></video><figcaption>Initial device animation. <a href="assets/hardware/hardware-for-heavy-metal.gif">Original GIF</a></figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware2.jpg"><img src="assets/hardware/hardware2.jpg" alt="Second version device cross-section and dimensions" loading="lazy"></a><figcaption>Version 2. Cross-section and dimensions.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware3.jpg"><img src="assets/hardware/hardware3.jpg" alt="Third iteration CAD drawing showing the internal circulation path" loading="lazy"></a><figcaption>Version 3. Internal circulation design.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware-12.jpg"><img src="assets/hardware/hardware-12.jpg" alt="Fabricated internal prototype structure" loading="lazy"></a><figcaption>Internal prototype structure.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware4.jpg"><img src="assets/hardware/hardware4.jpg" alt="Silver-ion device sensor and motor design" loading="lazy"></a><figcaption>Silver-ion device. Sensors and motor.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware5.jpg"><img src="assets/hardware/hardware5.jpg" alt="Silver-ion device assembly design" loading="lazy"></a><figcaption>Assembly design.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware6.jpg"><img src="assets/hardware/hardware6.jpg" alt="Adsorption carrier design" loading="lazy"></a><figcaption>Adsorption carrier.</figcaption></figure>
+            <figure><video controls muted loop playsinline preload="none" poster="assets/hardware/hardware-10-poster.jpg" aria-label="Silver-ion device internal CAD animation"><source src="assets/hardware/hardware-10.mp4" type="video/mp4"></video><figcaption>Internal assembly animation. <a href="assets/hardware/hardware-10.gif">Original GIF</a></figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware7.jpg"><img src="assets/hardware/hardware7.jpg" alt="Silver-ion recovery hardware model" loading="lazy"></a><figcaption>Silver-ion recovery model.</figcaption></figure>
+            <figure><video controls loop muted playsinline preload="none" poster="assets/hardware/hardware9-poster.jpg" aria-label="Silver-ion device CAD animation"><source src="assets/hardware/hardware9.mp4" type="video/mp4"></video><figcaption>Silver-ion recovery device. CAD animation.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware8.jpg"><img src="assets/hardware/hardware8.jpg" alt="Annotated device photograph showing the water inlet, outlet and electrode" loading="lazy"></a><figcaption>Water inlet, outlet and electrode.</figcaption></figure>
+          </div>
+          <p class="credit">Drawings, lab photos and animations by <a href="https://2023.igem.wiki/xjtlu-china/hardware.html">XJTLU-China 2023</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+        </details>
+      </article>
+      <article id="gantry" class="build" data-gallery>
+        <div class="pair">
+          <a class="photo" href="assets/br-gantry.jpg" data-view aria-label="Enlarge the gantry photo"><img src="assets/br-gantry.jpg" width="1200" height="1600" loading="lazy" alt="The stepper-driven gantry inside its safety enclosure"></a>
+          <a class="photo" href="assets/br-controls.jpg" data-view aria-label="Enlarge the control cabinet photo"><img src="assets/br-controls.jpg" width="1200" height="1600" loading="lazy" alt="The control cabinet with motor drivers, relay board and Arduino wiring"></a>
+        </div>
+        <div class="build-text">
+          <div class="byline"><h3>Pick-and-place gantry</h3><span>2025</span></div>
+          <p>We kept blowing fuses. The Arduino Mega driving the stepper motors ran at 5 V, but the B&amp;R controller for the pneumatic arm ran at 24 V.</p>
+          <p>I wired a relay between the two controllers. The Arduino could then signal the arm to pick up a part without exposing the 5 V circuit to 24 V.</p>
+          <div class="links"><a href="assets/br-gantry.jpg">Gantry photo</a><a href="assets/br-controls.jpg">Control cabinet</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="publications" aria-labelledby="pub-heading">
+      <div class="section-title">
+        <h2 id="pub-heading">Publications</h2>
+        <div class="filters" role="group" aria-label="Papers to show" hidden>
+          <button type="button" aria-pressed="true" data-mode="selected">Selected</button>
+          <button type="button" aria-pressed="false" data-mode="all">All 8</button>
+        </div>
+      </div>
+      <p class="sr" role="status" id="paper-status"></p>
+      <h3 class="sr">Conference papers</h3>
+      <div class="papers">
+        <article class="paper" id="pe-gpt">
+          <a class="diagram" data-view href="assets/research/pe-gpt.webp" aria-label="Enlarge PE-GPT multi-agent design and review workflow"><img alt="PE-GPT multi-agent design and review workflow" height="606" loading="lazy" src="assets/research/pe-gpt.webp" width="1470"/></a>
+          <div class="paper-info">
+            <p class="venue">IEEE IRAI 2026 · Accepted · IEEE IES SYPA Travel Award</p>
+            <h4 class="paper-title"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">PE-GPT 2.0: A Trustworthy Multi-Agent Design Framework for Power Converters</a></h4>
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li</p>
-            <p class="recognition">IEEE IES SYPA Travel Award</p>
-            <div class="paper-links"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">3-min video <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/spongelovesorange/PE-MAS">Code</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">ICDM 2026 <span>Accepted</span></p>
-            <h4>Explain, Then Forget: Recommendation Unlearning under Asymmetric Access Constraint</h4>
+            <p class="summary">I built the checks for component ratings and the PLECS simulation step in our converter design workflow.</p>
+            <div class="links"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">Video</a><a href="https://github.com/spongelovesorange/PE-GPT-2.0">Code</a></div>
+          </div>
+        </article>
+        <article class="paper" id="ceu">
+          <a class="diagram" data-view href="assets/research/ceu.webp" aria-label="Enlarge Recommendation explanation and unlearning workflow under asymmetric access"><img alt="Recommendation explanation and unlearning workflow under asymmetric access" height="579" loading="lazy" src="assets/research/ceu.webp" width="753"/></a>
+          <div class="paper-info">
+            <p class="venue">IEEE ICDM 2026 · Accepted</p>
+            <h4 class="paper-title"><a href="https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf">Explain, Then Forget: Recommendation Unlearning under Asymmetric Access Constraint</a></h4>
             <p class="authors">Haichao Zhang, Chong Zhang, Wen Wang, <strong>Shi Qiu</strong>, Peiyu Hu, Jia Wang</p>
-            <div class="paper-links"><a href="papers/ceu-explain-then-forget.pdf">PDF</a><a href="https://github.com/zhanghaichao520/Explain-and-Forget">Code</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">ICONIP 2026 <span>Accepted</span></p>
-            <h4>Explaining Graph Recommendations via Counterfactual Support Sets</h4>
+            <p class="summary">We study how to remove the influence of a user’s data when we can query a recommender but can’t inspect its weights.</p>
+            <div class="links"><a href="https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf">Paper</a><a href="papers/ceu-explain-then-forget.pdf">Submitted PDF</a><a href="https://github.com/zhang-haichao/CEU">Code</a></div>
+          </div>
+        </article>
+        <article class="paper more-paper" id="cosrec">
+          <a class="diagram" data-view href="assets/research/cosrec.webp" aria-label="Enlarge CoSRec counterfactual support set explanation framework"><img alt="CoSRec counterfactual support set explanation framework" height="732" loading="lazy" src="assets/research/cosrec.webp" width="1053"/></a>
+          <div class="paper-info">
+            <p class="venue">ICONIP 2026 · Accepted</p>
+            <h4 class="paper-title"><a href="papers/counterfactual-support-sets.pdf">Explaining Graph Recommendations via Counterfactual Support Sets</a></h4>
             <p class="authors">Haichao Zhang, Chong Zhang, Can Wang, <strong>Shi Qiu</strong>, Jia Wang</p>
-            <div class="paper-links"><a href="papers/counterfactual-support-sets.pdf">PDF</a><a href="https://github.com/zhang-haichao/CoSRec">Code</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">ICONIP 2026 <span>Accepted</span></p>
-            <h4>Topology-Aware Inverse Preference Learning for Robust Hybrid Voting Systems</h4>
+            <p class="summary">We look for a small set of past interactions that would change a recommendation if we removed them.</p>
+            <div class="links"><a href="papers/counterfactual-support-sets.pdf">PDF</a><a href="https://github.com/zhang-haichao/CoSRec">Code</a></div>
+          </div>
+        </article>
+        <article class="paper more-paper" id="hybrid-voting">
+          <a class="diagram" data-view href="assets/research/tipl.png" aria-label="Enlarge TIPL figure"><img src="assets/research/tipl.png" alt="From observed voting results to estimated audience preferences" width="977" height="578" loading="lazy"></a>
+          <div class="paper-info">
+            <p class="venue">ICONIP 2026 · Accepted</p>
+            <h4 class="paper-title"><a href="papers/topology-aware-inverse-preference-learning.pdf">Topology-Aware Inverse Preference Learning for Robust Hybrid Voting Systems</a></h4>
             <p class="authors">Can Wang, <strong>Shi Qiu</strong>, Haichao Zhang</p>
-            <div class="paper-links"><a href="papers/topology-aware-inverse-preference-learning.pdf">PDF</a><a href="https://github.com/canwang217/Topology-Aware-Inverse-Preference-Learning">Code</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">ICDM 2025</p>
-            <h4>Customized Retrieval-Augmented Generation with LLM for Debiasing Recommendation Unlearning</h4>
+            <p class="summary">We study how to infer audience preferences from the results of competitions that combine expert scores and public votes.</p>
+            <div class="links"><a href="papers/topology-aware-inverse-preference-learning.pdf">PDF</a><a href="https://github.com/canwang217/Topology-Aware-Inverse-Preference-Learning">Code</a></div>
+          </div>
+        </article>
+        <article class="paper" id="retrieval">
+          <a class="diagram" data-view href="assets/research/cragru.png" aria-label="Enlarge CRAGRU figure"><img src="assets/research/cragru.png" alt="Retrieval, filtering and generation in the CRAGRU model" width="835" height="620" loading="lazy"></a>
+          <div class="paper-info">
+            <p class="venue">IEEE ICDM 2025</p>
+            <h4 class="paper-title"><a href="papers/rag-recommendation-unlearning.pdf">Customized Retrieval-Augmented Generation with LLM for Debiasing Recommendation Unlearning</a></h4>
             <p class="authors">Haichao Zhang, Chong Zhang, Peiyu Hu, <strong>Shi Qiu</strong>, Jia Wang</p>
-            <div class="paper-links"><a href="papers/rag-recommendation-unlearning.pdf">PDF</a><a href="https://arxiv.org/abs/2511.05494">arXiv</a><a href="https://github.com/zhanghaichao520/LLM_rec_unlearning">Code</a></div>
-          </li>
-        </ol>
-
-        <div class="group-heading manuscript-heading"><h3>Research manuscripts</h3><span>* Equal contribution</span></div>
-        <ol class="papers" start="6">
-          <li class="paper">
-            <p class="venue">AAAI / IAAI 2027 <span>Under review</span></p>
-            <h4>PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design</h4>
+            <p class="summary">I tested three ways to retrieve context when removing one person’s interactions affects what similar users see.</p>
+            <div class="links"><a href="papers/rag-recommendation-unlearning.pdf">PDF</a><a href="https://arxiv.org/abs/2511.05494">arXiv</a><a href="https://github.com/zhang-haichao/LLM_rec_unlearning">Code</a></div>
+          </div>
+        </article>
+      </div>
+      <h3 class="subsection">Preprints and manuscripts</h3>
+      <div class="papers">
+        <article class="paper" id="powerfix">
+          <a class="diagram" data-view href="assets/research/powerfix.webp" aria-label="Enlarge PowerFix diagnosis, constrained repair, and independent validation framework"><img alt="PowerFix diagnosis, constrained repair, and independent validation framework" height="765" loading="lazy" src="assets/research/powerfix.webp" width="1512"/></a>
+          <div class="paper-info">
+            <p class="venue">Preprint · 2026 · * Equal contribution</p>
+            <h4 class="paper-title"><a href="papers/powerfix.pdf">PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design</a></h4>
             <p class="authors">Can Wang*, <strong>Shi Qiu*</strong>, Fanfan Lin</p>
-            <div class="paper-links"><a href="papers/powerfix.pdf">PDF</a><a href="https://github.com/spongelovesorange/PowerFix">Code</a><a href="https://openreview.net/forum?id=22osZ1WNTX">OpenReview</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">Research manuscript &middot; 2026 <span>Unpublished</span></p>
-            <h4>PE-Bench: A Benchmark for Evaluating Agent-Based Power Electronics Design Systems</h4>
+            <p class="summary">When a simulated converter fails, PowerFix proposes a change and checks whether it broke anything else.</p>
+            <div class="links"><a href="papers/powerfix.pdf">PDF</a><a href="https://arxiv.org/abs/2611.33712">arXiv</a><a href="https://github.com/spongelovesorange/PowerFix">Code</a><a href="https://openreview.net/forum?id=22osZ1WNTX">OpenReview</a></div>
+          </div>
+        </article>
+        <article class="paper" id="pe-bench">
+          <a class="diagram" data-view href="assets/research/pe-bench.webp" aria-label="Enlarge PE-Bench comparison of static, simulation-only, and domain-specific evaluation"><img alt="PE-Bench comparison of static, simulation-only, and domain-specific evaluation" height="495" loading="lazy" src="assets/research/pe-bench.webp" width="1005"/></a>
+          <div class="paper-info">
+            <p class="venue">Manuscript · 2026</p>
+            <h4 class="paper-title"><a href="papers/pe-bench.pdf">PE-Bench: A Benchmark for Evaluating Agent-Based Power Electronics Design Systems</a></h4>
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li, Kezhi Mao, Junhua Liu</p>
-            <div class="paper-links"><a href="papers/pe-bench.pdf">PDF</a><a href="https://github.com/spongelovesorange/PE-Bench">Code</a><a href="https://openreview.net/forum?id=fXrhGKmjPn">OpenReview</a></div>
-          </li>
-          <li class="paper">
-            <p class="venue">ACM TOIS <span>Under review</span></p>
-            <h4>Distilled Prompt Tuning for Efficient GNN-based Recommendation Unlearning</h4>
+            <p class="summary">We check whether a converter design runs in simulation and whether it meets the original specifications.</p>
+            <div class="links"><a href="papers/pe-bench.pdf">PDF</a><a href="https://github.com/spongelovesorange/PE-Bench">Code</a><a href="https://openreview.net/forum?id=fXrhGKmjPn">OpenReview</a></div>
+          </div>
+        </article>
+        <article class="paper more-paper" id="dpu">
+          <a class="diagram" data-view href="assets/research/dpu.png" aria-label="Enlarge DPU figure"><img src="assets/research/dpu.png" alt="Two approaches to forgetting interactions, retraining model weights or tuning prompts" width="685" height="341" loading="lazy"></a>
+          <div class="paper-info">
+            <p class="venue">ACM TOIS · Under review</p>
+            <h4 class="paper-title"><a href="papers/distilled-prompt-unlearning.pdf">Distilled Prompt Tuning for Efficient GNN-based Recommendation Unlearning</a></h4>
             <p class="authors">Haichao Zhang, <strong>Shi Qiu</strong>, Hao Chen, Dongxiao Hu, Chong Zhang, Elliott Wen, Jia Wang</p>
-            <div class="paper-links"><a href="papers/distilled-prompt-unlearning.pdf">PDF</a><a href="https://github.com/zhanghaichao520/Prompt-Unlearning">Code</a></div>
-          </li>
-        </ol>
-      </div></section>
-
-      <section id="research"><div class="section-inner">
-        <div class="section-heading"><h2>Research</h2></div>
-        <p class="section-intro">From controlling what a model forgets to checking what an agent does.</p>
-        <article class="research-row"><span class="research-number">01</span><div><h3>Evaluate reliably</h3><p>With <strong>PE-Bench</strong>, I study how to evaluate engineering agents beyond simulation success: checking specification compliance, physical consistency, component feasibility, and the evidence supporting a design.</p></div></article>
-        <article class="research-row"><span class="research-number">02</span><div><h3>Correct verifiably</h3><p><strong>PowerFix</strong> connects physics-guided diagnosis with constrained patches and independent validation. This continues a broader interest in controllable model behavior, rooted in recommendation unlearning and counterfactual explanation.</p></div></article>
-        <article class="research-row"><span class="research-number">03</span><div><h3>Keep decisions grounded</h3><p><strong>PE-GPT 2.0</strong> brings review gates and engineering evidence into multi-agent design. For <strong>XJTLU-Software, iGEM 2026</strong>, I developed and deployed <strong>AMPilot</strong>, an LLM/RAG-assisted antimicrobial peptide design agent with source tracking, checkpointed execution, human approvals, and biosafety-aware output controls.</p><div class="paper-links"><a href="https://ampilotlab.com">AMPilot live platform</a><a href="https://2026.igem.wiki/xjtlu-software/">2026 project wiki</a><a href="https://github.com/spongelovesorange/Aegis-AMP">Prototype code</a></div><p class="project-note">iGEM 2026 Gold Medal &middot; Best Software Nominee.</p></div></article>
-      </div></section>
-
-      <section id="background"><div class="section-inner">
-        <div class="section-heading"><h2>Background</h2></div>
-        <div class="background-row"><span class="date">2026 &ndash; 2028</span><div><h3>New York University</h3><p>M.S. in Computer Science, Courant Institute<br>Expected May 2028</p></div></div>
-        <div class="background-row"><span class="date">2022 &ndash; 2026</span><div><h3>Xi'an Jiaotong-Liverpool University</h3><p>B.Eng. in Electrical Engineering</p></div></div>
-        <div class="background-row"><span class="date">Research</span><div><h3>Zhejiang University &middot; ZJU-UIUC Institute</h3><p>Research Assistant with Prof. Fanfan Lin<br>Trustworthy multi-agent systems for engineering design</p></div></div>
-        <div class="background-row"><span class="date">Jun &ndash; Nov 2025</span><div><h3>Microsoft</h3><p>Artificial Intelligence Engineer Intern</p></div></div>
-      </div></section>
-
-      <section id="honors"><div class="section-inner">
-        <div class="section-heading"><h2>Selected honors</h2></div>
-        <div class="honor"><span class="date">2026</span><div><h3>iGEM Gold Medal; Best Software Nominee</h3><p><a href="https://2026.igem.wiki/xjtlu-software/">AMPilot</a> &middot; XJTLU-Software team</p></div></div>
-        <div class="honor"><span class="date">2026</span><div><h3>IEEE IES SYPA Travel Award</h3><p>One of 10 award recipients, for PE-GPT 2.0.</p><a href="https://www.youtube.com/watch?v=JzlFLe246RY">Watch the research video <span aria-hidden="true">&#8599;</span></a></div></div>
-        <div class="honor"><span class="date">2026</span><div><h3>China Scholarship Council (CSC) Doctoral Scholarship</h3><p>48-month funding for PhD study at McGill University; start deferred due to study-permit delays.</p></div></div>
-        <div class="honor"><span class="date">2024</span><div><h3>iGEM Bronze Medal</h3><p><a href="https://2024.igem.wiki/xjtlu-china/index.html">Eco MEGA</a> &middot; XJTLU-China team</p></div></div>
-        <div class="honor"><span class="date">2023</span><div><h3>iGEM Gold Medal</h3><p><a href="https://2023.igem.wiki/xjtlu-china/">CLARITEIN</a> &middot; Software and modeling lead, XJTLU-China team</p></div></div>
-      </div></section>
-      <section id="built"><div class="section-inner">
-        <div class="section-heading reveal"><h2>Things I've built.</h2></div>
-        <article class="build-project">
-          <div class="build-copy reveal"><p class="eyebrow">Heavy-metal wastewater devices &middot; iGEM 2023</p><h3>Three versions. One goal:<br>every drop touches the protein.</h3><p>I designed three iterations of a protein-based adsorption device in SolidWorks, moving from a flow-through column to an internally circulating design after working through the problem with our wet-lab and modeling teams.</p><p>A second design for silver-ion recovery incorporates a waterproof motor for bidirectional circulation, a temperature and humidity sensor, and an ion-selective electrode. I 3D-printed and wired prototype parts with Arduino, teaching myself CAD and embedded systems in my first year.</p><a href="https://2023.igem.wiki/xjtlu-china/hardware.html">Full design notes &#8599;</a></div>
-          <div class="cad-gallery reveal">
-            <figure><a href="assets/hardware/hardware3.jpg"><img src="assets/hardware/hardware3.jpg" alt="Third iteration CAD drawing showing the internal circulation path" loading="lazy"></a><figcaption>Version 3. Internal circulation design.</figcaption></figure>
-            <figure><video autoplay loop muted playsinline preload="metadata" poster="assets/hardware/hardware9-poster.jpg" aria-label="Silver-ion device CAD animation"><source src="assets/hardware/hardware9.mp4" type="video/mp4"></video><figcaption>Silver-ion recovery device. CAD animation.</figcaption></figure>
-          </div>
-          <figure class="prototype-figure reveal"><a href="assets/igem-prototypes.jpg" aria-label="View original iGEM prototype photograph"><img src="assets/igem-prototypes-cutout.jpg" width="1448" height="1086" alt="Pink prototype parts, Arduino, OLED, and connecting wires" loading="lazy"></a><figcaption>First-year prototype parts, 2023. <a href="assets/igem-prototypes.jpg">Original photograph</a>.</figcaption></figure>
-          <details class="design-archive"><summary>More drawings &amp; animations</summary><div class="archive-grid" id="design-gallery">
-            <figure><a href="assets/hardware/hardware1.jpg"><img src="assets/hardware/hardware1.jpg" alt="First version flow-through column CAD drawing" loading="lazy"></a><figcaption>Version 1. Flow-through column.</figcaption></figure>
-            <figure><video autoplay muted loop playsinline preload="metadata" poster="assets/hardware/hardware-for-heavy-metal-poster.jpg" aria-label="Heavy-metal adsorption device animation"><source src="assets/hardware/hardware-for-heavy-metal.mp4" type="video/mp4"></video><figcaption>Initial device animation. <a href="assets/hardware/hardware-for-heavy-metal.gif">Original GIF</a></figcaption></figure>
-            <figure><a href="assets/hardware/hardware2.jpg"><img src="assets/hardware/hardware2.jpg" alt="Second version device cross-section and dimensions" loading="lazy"></a><figcaption>Version 2. Cross-section and dimensions.</figcaption></figure>
-            <figure><a href="assets/hardware/hardware-12.jpg"><img src="assets/hardware/hardware-12.jpg" alt="Fabricated internal prototype structure" loading="lazy"></a><figcaption>Internal prototype structure.</figcaption></figure>
-            <figure><a href="assets/hardware/hardware4.jpg"><img src="assets/hardware/hardware4.jpg" alt="Silver-ion device sensor and motor design" loading="lazy"></a><figcaption>Silver-ion device. Sensors and motor.</figcaption></figure>
-            <figure><a href="assets/hardware/hardware5.jpg"><img src="assets/hardware/hardware5.jpg" alt="Silver-ion device assembly design" loading="lazy"></a><figcaption>Assembly design.</figcaption></figure>
-            <figure><a href="assets/hardware/hardware6.jpg"><img src="assets/hardware/hardware6.jpg" alt="Adsorption carrier design" loading="lazy"></a><figcaption>Adsorption carrier.</figcaption></figure>
-            <figure><video autoplay muted loop playsinline preload="metadata" poster="assets/hardware/hardware-10-poster.jpg" aria-label="Silver-ion device internal CAD animation"><source src="assets/hardware/hardware-10.mp4" type="video/mp4"></video><figcaption>Internal assembly animation. <a href="assets/hardware/hardware-10.gif">Original GIF</a></figcaption></figure>
-            <figure><a href="assets/hardware/hardware7.jpg"><img src="assets/hardware/hardware7.jpg" alt="Silver-ion recovery hardware model" loading="lazy"></a><figcaption>Silver-ion recovery model.</figcaption></figure>
-            <figure><a href="assets/hardware/hardware8.jpg"><img src="assets/hardware/hardware8.jpg" alt="Protein membrane placement in the device" loading="lazy"></a><figcaption>Protein membrane placement.</figcaption></figure>
-          </div></details>
-        </article>
-        <article class="build-project">
-          <div class="build-copy reveal"><p class="eyebrow">Pick-and-place gantry &middot; with B&amp;R &middot; March &ndash; June 2025</p><h3>Two controllers. Two voltages.<br>One relay board.</h3><p>A stepper-driven gantry with a pneumatic arm, coordinated by an Arduino Mega and a B&amp;R PLC. I designed the relay interface that let the two controllers communicate safely across voltage levels.</p></div>
-          <div class="hardware-gallery reveal">
-            <figure><a href="assets/br-gantry.jpg"><img src="assets/br-gantry.jpg" width="1200" height="1600" loading="lazy" alt="Stepper-driven gantry inside a yellow safety enclosure"></a><figcaption>The stepper-driven gantry.</figcaption></figure>
-            <figure><a href="assets/br-controls.jpg"><img src="assets/br-controls.jpg" width="1200" height="1600" loading="lazy" alt="Control cabinet containing motor drivers, relay board, and Arduino interface wiring"></a><figcaption>Relay interface and control cabinet.</figcaption></figure>
+            <p class="summary">I compared prompt tuning with retraining a graph recommender after removing selected interactions.</p>
+            <div class="links"><a href="papers/distilled-prompt-unlearning.pdf">PDF</a><a href="https://github.com/zhang-haichao/Prompt-Unlearning">Code</a></div>
           </div>
         </article>
-        <article class="wiki-project reveal"><p class="eyebrow">iGEM team websites &middot; 2023 &amp; 2024</p><h3>Built for the team.</h3><p>I built both XJTLU-China team wikis by hand.</p><div class="paper-links"><a href="https://2023.igem.wiki/xjtlu-china/">2023 team wiki</a><a href="https://2024.igem.wiki/xjtlu-china/index.html">2024 team wiki</a></div></article>
-        <p class="source-note">Design media from <a href="https://2023.igem.wiki/xjtlu-china/hardware.html">XJTLU-China, iGEM 2023</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). CAD drawings show designs, not validated treatment performance.</p>
-      </div></section>
-      <footer><div class="section-inner"><span>Shi Qiu &middot; Updated November 2026</span><a href="#home">Back to top &#8593;</a></div></footer>
-    </main>
-  </div>
+      </div>
+    </section>
+
+    <section id="research" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Software</h2>
+      <article class="build" id="ampilot">
+        <a class="screen" data-view href="assets/research/ampilot.avif"><img src="assets/research/ampilot.avif" loading="lazy" width="1280" height="720" alt="AMPilot workspace with a conversation panel and source navigation"></a>
+        <div class="build-text">
+          <div class="byline"><h3>AMPilot</h3><span>iGEM · 2026</span></div>
+          <p>I built and deployed a workspace for our iGEM team’s peptide research. It saves each step so a teammate can stop, check the sources behind an answer and pick up where they left off.</p>
+          <div class="links"><a href="https://ampilotlab.com/">Open AMPilot</a><a href="https://2026.igem.wiki/xjtlu-software/software">Software notes</a></div>
+        </div>
+      </article>
+      <article class="build" id="bad-actors">
+        <a class="screen" data-view href="assets/research/bad-actors.jpg"><img src="assets/research/bad-actors.jpg" loading="lazy" width="840" height="356" alt="The Bad Actors puppet on stage with Mr. Stubbs watching from the front row"></a>
+        <div class="build-text">
+          <div class="byline"><h3>Bad Actors</h3><span>2026</span></div>
+          <p>I made a game of charades for the browser. You pose a puppet to act out a prompt. Mr. Stubbs, the critic in the front row, gets one still image to figure out what you meant.</p>
+          <div class="links"><a href="https://bad-actors-shi.app.space/">Play</a><a href="https://github.com/spongelovesorange/bad-actors">Code and build notes</a></div>
+        </div>
+      </article>
+      <p class="wikis">I also built our iGEM team websites for <a href="https://2023.igem.wiki/xjtlu-china/">CLARITEIN (2023)</a>, <a href="https://2024.igem.wiki/xjtlu-china/index.html">Eco MEGA (2024)</a> and <a href="https://2026.igem.wiki/xjtlu-software/">AMPilot (2026)</a>.</p>
+      <p class="credit">AMPilot screenshot from <a href="https://2026.igem.wiki/xjtlu-software/">XJTLU-Software 2026</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </section>
+
+    <section id="background" aria-labelledby="background-heading">
+      <h2 id="background-heading">Background</h2>
+      <dl class="history">
+        <div><dt>2026 – present</dt><dd><strong>New York University, Courant Institute</strong><br>MS in Computer Science, expected May 2028</dd></div>
+        <div><dt>2022 – 2026</dt><dd><strong>Xi’an Jiaotong-Liverpool University</strong><br>BEng in Electrical Engineering</dd></div>
+      </dl>
+      <h3 class="subsection">Research and industry</h3>
+      <dl class="history">
+        <div><dt>Sep 2026 – present</dt><dd><strong>University of Georgia</strong> · Remote<br>Research assistant with Prof. Zhen Xiang on multi-agent safety</dd></div>
+        <div><dt>Feb – Oct 2026</dt><dd><strong>Zhejiang University, ZJU-UIUC Institute</strong><br>Research assistant with Prof. Fanfan Lin on power electronics</dd></div>
+        <div><dt>Apr 2025 – Aug 2026</dt><dd><strong>Xi’an Jiaotong-Liverpool University</strong><br>Recommendation unlearning with Prof. Jia Wang</dd></div>
+        <div><dt>Jun – Nov 2025</dt><dd><strong>Microsoft China</strong><br>Artificial Intelligence Engineer Intern</dd></div>
+      </dl>
+      <h3 id="honors" class="subsection">Selected honors</h3>
+      <dl class="history awards">
+        <div><dt>2026</dt><dd>iGEM Gold Medal and Best Software nomination · <a href="#ampilot">AMPilot</a></dd></div>
+        <div><dt>2026</dt><dd>IEEE IES SYPA Travel Award · <a href="#pe-gpt">PE-GPT 2.0</a></dd></div>
+        <div><dt>2026</dt><dd>China Scholarship Council Doctoral Scholarship</dd></div>
+        <div><dt>2024</dt><dd>iGEM Bronze Medal · <a href="https://2024.igem.wiki/xjtlu-china/index.html">Eco MEGA</a></dd></div>
+        <div><dt>2023</dt><dd>iGEM Gold Medal · <a href="#wastewater">CLARITEIN</a></dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Shi Qiu · New York, NY</span>
+    <a href="mailto:sq2335@nyu.edu">Email</a>
+    <a href="files/Shi_Qiu_CV.pdf?v=20261221">CV</a>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <dialog aria-label="Image viewer" id="viewer">
+    <div class="viewer-inner">
+      <button type="button" aria-label="Close image" class="close">×</button>
+      <img alt="">
+      <div class="viewer-info">
+        <button type="button" aria-label="Previous image" class="prev">←</button>
+        <p aria-live="polite"></p>
+        <button type="button" aria-label="Next image" class="next">→</button>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>
