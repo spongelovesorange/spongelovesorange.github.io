@@ -1,27 +1,5 @@
 (() => {
   const root = document.documentElement
-  const theme = document.querySelector('.theme-toggle')
-  const systemTheme = matchMedia('(prefers-color-scheme: dark)')
-  const applyTheme = mode => {
-    root.dataset.theme = mode
-    const label = mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
-    theme.setAttribute('aria-label', label)
-    theme.title = label
-    document.querySelector('meta[name="theme-color"]').content =
-      getComputedStyle(root).getPropertyValue('--page').trim()
-  }
-  applyTheme(root.dataset.theme)
-  theme.hidden = false
-  theme.addEventListener('click', () => {
-    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark')
-    try { localStorage.setItem('shi-theme', root.dataset.theme) } catch {}
-  })
-  systemTheme.addEventListener('change', event => {
-    let saved
-    try { saved = localStorage.getItem('shi-theme') } catch {}
-    if (!saved) applyTheme(event.matches ? 'dark' : 'light')
-  })
-
   const navigation = Array.from(document.querySelectorAll('nav a'))
   const sections = navigation.map(link => document.querySelector(link.hash))
   const mast = document.querySelector('.mast')

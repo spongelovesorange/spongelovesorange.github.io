@@ -2,11 +2,13 @@
 
 [GitHub Pages](https://spongelovesorange.github.io/) publishes this directory from `master` at `/docs`. The site is static and needs no build step. To preview, run `python3 -m http.server 8746 --bind 127.0.0.1` here and visit http://127.0.0.1:8746/.
 
-Edit the copy in `index.html` and the responsive layout in `assets/style.css`. The early theme switch lives in `assets/theme.js`. The gallery viewer, publication filters, section navigation and theme control live in `assets/site.js`. The text, full paper list, hardware gallery and downloads also work without JavaScript.
+Edit the copy in `index.html` and the responsive layout in `assets/style.css`. The screen layout stays dark regardless of system preferences. The gallery viewer, publication filters and section navigation live in `assets/site.js`. The text, full paper list, hardware gallery and downloads also work without JavaScript.
 
 Keep `#built` as the link to the hardware projects. Emails and the CV link directly to that section. Check the mobile layout, dark mode, keyboard navigation and direct links to individual papers when changing the page.
 
 ## Public assets and credits
+
+- `assets/sq.svg` is the SQ monogram in the header and tab. The PNG, ICO and home screen icons use the same artwork.
 
 - `assets/shi-qiu.jpg`, `assets/br-*.jpg` and `assets/igem-prototypes.jpg` are original photographs with metadata removed. The earlier cutout remains available for old links.
 - `assets/bench/` holds four silent MP4 excerpts and their posters. Use the edited copies only. The car footage shows a spin on a bare floor. No line-tracking test is shown.
