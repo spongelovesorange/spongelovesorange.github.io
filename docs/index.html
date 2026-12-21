@@ -17,8 +17,8 @@
   <link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <script src="assets/theme.js"></script>
-  <link rel="stylesheet" href="assets/style.css?v=20261221">
-  <script src="assets/site.js?v=20261221" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261221b">
+  <script src="assets/site.js?v=20261221b" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +52,7 @@
       </div>
       <div class="contacts">
         <a href="mailto:sq2335@nyu.edu">sq2335@nyu.edu</a>
-        <a href="files/Shi_Qiu_CV.pdf?v=20261221" type="application/pdf">CV<span class="out" aria-hidden="true">↗</span></a>
+        <a href="files/Shi_Qiu_CV.pdf?v=20261221b" type="application/pdf">CV<span class="out" aria-hidden="true">↗</span></a>
         <a href="https://github.com/spongelovesorange">GitHub</a>
         <a href="https://openreview.net/profile?id=~Shi_Qiu7">OpenReview</a>
       </div>
@@ -91,16 +91,48 @@
       </article>
       <article id="gantry" class="build" data-gallery>
         <div class="pair">
-          <a class="photo" href="assets/br-gantry.jpg" data-view aria-label="Enlarge the gantry photo"><img src="assets/br-gantry.jpg" width="1200" height="1600" loading="lazy" alt="The stepper-driven gantry inside its safety enclosure"></a>
+          <a class="photo clip" href="assets/bench/homing.mp4" data-clip="Homing test" data-note="I’m testing how the stepper motors bring the gantry back to its home position." aria-label="Play the gantry homing test, 10 seconds">
+            <img src="assets/bench/homing.jpg" width="544" height="704" loading="lazy" alt="The gantry carriage on its rails inside the yellow safety enclosure">
+            <span class="runtime" aria-hidden="true">0:10</span>
+          </a>
           <a class="photo" href="assets/br-controls.jpg" data-view aria-label="Enlarge the control cabinet photo"><img src="assets/br-controls.jpg" width="1200" height="1600" loading="lazy" alt="The control cabinet with motor drivers, relay board and Arduino wiring"></a>
         </div>
         <div class="build-text">
           <div class="byline"><h3>Pick-and-place gantry</h3><span>2025</span></div>
           <p>We kept blowing fuses. The Arduino Mega driving the stepper motors ran at 5 V, but the B&amp;R controller for the pneumatic arm ran at 24 V.</p>
           <p>I wired a relay between the two controllers. The Arduino could then signal the arm to pick up a part without exposing the 5 V circuit to 24 V.</p>
-          <div class="links"><a href="assets/br-gantry.jpg">Gantry photo</a><a href="assets/br-controls.jpg">Control cabinet</a></div>
+          <div class="links"><a href="assets/bench/homing.mp4" data-play="homing">Watch homing test</a><a href="assets/br-gantry.jpg">Gantry photo</a><a href="assets/br-controls.jpg">Control cabinet</a></div>
         </div>
       </article>
+      <div id="workbench">
+        <h3 class="subsection">Things I built for fun</h3>
+        <div class="bench-grid" data-gallery>
+          <article id="fingerprint">
+            <a class="clip" href="assets/bench/fingerprint.mp4" data-clip="Fingerprint switch" data-note="Up, up, down on the joystick lets me add a fingerprint. Holding the black button clears the saved prints." aria-label="Play the fingerprint switch demo, 7 seconds">
+              <img src="assets/bench/fingerprint.jpg" width="720" height="832" loading="lazy" alt="A small yellow fan, joystick and fingerprint reader wired together on a breadboard">
+              <span class="runtime" aria-hidden="true">0:07</span>
+            </a>
+            <h4>Fingerprint switch</h4>
+            <p>When the reader recognizes my finger, the fan starts spinning, the LED turns green and the display confirms the match.</p>
+          </article>
+          <article id="line-follower">
+            <a class="clip" href="assets/bench/car.mp4" data-clip="Line-following car" data-note="This clip shows a turn on a bare floor. There’s no line in the shot." aria-label="Play the car spinning on the floor, 3 seconds">
+              <img src="assets/bench/car.jpg" width="720" height="910" loading="lazy" alt="Small two-wheeled car with two green lights on a wooden floor">
+              <span class="runtime" aria-hidden="true">0:03</span>
+            </a>
+            <h4>Line-following car</h4>
+            <p>I built this little car to follow a black line. The only clip I could find shows it spinning in circles on a bare floor.</p>
+          </article>
+          <article id="nfc">
+            <a class="clip" href="assets/bench/nfc.mp4" data-clip="NFC reader" data-note="The reader accepts the blue key fob." data-switch-at="5.4" data-second-note="The reader rejects the white card." aria-label="Play the NFC reader test, 9 seconds">
+              <img src="assets/bench/nfc.jpg" width="720" height="388" loading="lazy" alt="A white card held against an NFC reader next to an Arduino, with a blue key fob on the desk">
+              <span class="runtime" aria-hidden="true">0:09</span>
+            </a>
+            <h4>NFC reader</h4>
+            <p>I tested the reader with two tags. It accepted the blue key fob and rejected the white card.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section id="publications" aria-labelledby="pub-heading">
@@ -108,7 +140,7 @@
         <h2 id="pub-heading">Publications</h2>
         <div class="filters" role="group" aria-label="Papers to show" hidden>
           <button type="button" aria-pressed="true" data-mode="selected">Selected</button>
-          <button type="button" aria-pressed="false" data-mode="all">All 8</button>
+          <button type="button" aria-pressed="false" data-mode="all">All 9</button>
         </div>
       </div>
       <p class="sr" role="status" id="paper-status"></p>
@@ -122,6 +154,16 @@
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li</p>
             <p class="summary">I built the checks for component ratings and the PLECS simulation step in our converter design workflow.</p>
             <div class="links"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">Video</a><a href="https://github.com/spongelovesorange/PE-GPT-2.0">Code</a></div>
+          </div>
+        </article>
+        <article class="paper" id="peac">
+          <a class="diagram" data-view href="assets/research/peac.svg" aria-label="Enlarge the results for 50 flyback design tasks"><img alt="On 50 design tasks, 42 candidates passed model checks, 41 reached verified delivery and 15 also met their efficiency targets." width="600" height="348" loading="lazy" src="assets/research/peac.svg"></a>
+          <div class="paper-info">
+            <p class="venue">IEEE PEAC 2026 · pp. 1763–1768</p>
+            <h4 class="paper-title"><a href="https://ieeexplore.ieee.org/abstract/document/11827955">PE-GPT 2.0: A Multiagent System for Flyback Converter Design</a></h4>
+            <p class="authors">Jingzhou Ding, <strong>Shi Qiu</strong>, Fanfan Lin</p>
+            <p class="summary">We tested whether eight agents could work together to design a flyback converter and revise it when calculations or simulations exposed a problem.</p>
+            <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/11827955">IEEE Xplore</a><a href="https://doi.org/10.1109/PEAC70599.2026.11827955">DOI</a></div>
           </div>
         </article>
         <article class="paper" id="ceu">
@@ -167,6 +209,16 @@
       </div>
       <h3 class="subsection">Preprints and manuscripts</h3>
       <div class="papers">
+        <article class="paper" id="dpu">
+          <a class="diagram" data-view href="assets/research/dpu.png" aria-label="Enlarge DPU figure"><img src="assets/research/dpu.png" alt="Two approaches to forgetting interactions, retraining model weights or tuning prompts" width="685" height="341" loading="lazy"></a>
+          <div class="paper-info">
+            <p class="venue">ACM TOIS · Under review</p>
+            <h4 class="paper-title"><a href="papers/distilled-prompt-unlearning.pdf">Distilled Prompt Tuning for Efficient GNN-based Recommendation Unlearning</a></h4>
+            <p class="authors">Haichao Zhang, <strong>Shi Qiu</strong>, Hao Chen, Dongxiao Hu, Chong Zhang, Elliott Wen, Jia Wang</p>
+            <p class="summary">I compared prompt tuning with retraining a graph recommender after removing selected interactions.</p>
+            <div class="links"><a href="papers/distilled-prompt-unlearning.pdf">Anonymous manuscript (PDF)</a><a href="https://github.com/zhang-haichao/Prompt-Unlearning">Code</a></div>
+          </div>
+        </article>
         <article class="paper" id="powerfix">
           <a class="diagram" data-view href="assets/research/powerfix.webp" aria-label="Enlarge PowerFix diagnosis, constrained repair, and independent validation framework"><img alt="PowerFix diagnosis, constrained repair, and independent validation framework" height="765" loading="lazy" src="assets/research/powerfix.webp" width="1512"/></a>
           <div class="paper-info">
@@ -185,16 +237,6 @@
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li, Kezhi Mao, Junhua Liu</p>
             <p class="summary">We check whether a converter design runs in simulation and whether it meets the original specifications.</p>
             <div class="links"><a href="papers/pe-bench.pdf">PDF</a><a href="https://github.com/spongelovesorange/PE-Bench">Code</a><a href="https://openreview.net/forum?id=fXrhGKmjPn">OpenReview</a></div>
-          </div>
-        </article>
-        <article class="paper more-paper" id="dpu">
-          <a class="diagram" data-view href="assets/research/dpu.png" aria-label="Enlarge DPU figure"><img src="assets/research/dpu.png" alt="Two approaches to forgetting interactions, retraining model weights or tuning prompts" width="685" height="341" loading="lazy"></a>
-          <div class="paper-info">
-            <p class="venue">ACM TOIS · Under review</p>
-            <h4 class="paper-title"><a href="papers/distilled-prompt-unlearning.pdf">Distilled Prompt Tuning for Efficient GNN-based Recommendation Unlearning</a></h4>
-            <p class="authors">Haichao Zhang, <strong>Shi Qiu</strong>, Hao Chen, Dongxiao Hu, Chong Zhang, Elliott Wen, Jia Wang</p>
-            <p class="summary">I compared prompt tuning with retraining a graph recommender after removing selected interactions.</p>
-            <div class="links"><a href="papers/distilled-prompt-unlearning.pdf">PDF</a><a href="https://github.com/zhang-haichao/Prompt-Unlearning">Code</a></div>
           </div>
         </article>
       </div>
@@ -248,16 +290,17 @@
   <footer class="wrap">
     <span>Shi Qiu · New York, NY</span>
     <a href="mailto:sq2335@nyu.edu">Email</a>
-    <a href="files/Shi_Qiu_CV.pdf?v=20261221">CV</a>
+    <a href="files/Shi_Qiu_CV.pdf?v=20261221b">CV</a>
     <a href="#home">Back to top ↑</a>
   </footer>
   <dialog aria-label="Image viewer" id="viewer">
     <div class="viewer-inner">
-      <button type="button" aria-label="Close image" class="close">×</button>
+      <button type="button" aria-label="Close viewer" class="close">×</button>
       <img alt="">
+      <video hidden controls muted loop playsinline preload="none" aria-describedby="media-caption"></video>
       <div class="viewer-info">
         <button type="button" aria-label="Previous image" class="prev">←</button>
-        <p aria-live="polite"></p>
+        <p id="media-caption" aria-live="polite"></p>
         <button type="button" aria-label="Next image" class="next">→</button>
       </div>
     </div>

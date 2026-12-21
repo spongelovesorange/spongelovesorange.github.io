@@ -9,11 +9,13 @@ Keep `#built` as the link to the hardware projects. Emails and the CV link direc
 ## Public assets and credits
 
 - `assets/shi-qiu.jpg`, `assets/br-*.jpg` and `assets/igem-prototypes.jpg` are original photographs with metadata removed. The earlier cutout remains available for old links.
+- `assets/bench/` holds four silent MP4 excerpts and their posters. Use the edited copies only. The car footage shows a spin on a bare floor. No line-tracking test is shown.
+- `assets/research/peac.svg` visualizes the counts from the abstract of [Ding, Qiu and Lin, IEEE PEAC 2026](https://doi.org/10.1109/PEAC70599.2026.11827955).
 - `assets/hardware/` contains images and animations from [XJTLU-China 2023](https://2023.igem.wiki/xjtlu-china/hardware.html), including MP4 playback copies and posters. The team shares them under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Label CAD renders separately from physical prototypes.
 - `assets/research/` contains figures from the linked papers. The previews use Figure 1 from PE-GPT 2.0, PowerFix, CEU, TIPL and DPU, and Figure 2 from PE-Bench, CoSRec and the ICDM 2025 retrieval paper.
 - The AMPilot screenshot comes from [XJTLU-Software 2026](https://2026.igem.wiki/xjtlu-software/software) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The game preview comes from [Bad Actors](https://github.com/spongelovesorange/bad-actors/blob/main/docs/verification/stubbs-delivery/stage-1440.jpg).
 - `assets/fonts/` contains Latin WOFF2 files for [Newsreader](https://github.com/google/fonts/tree/main/ofl/newsreader) and [Source Sans 3](https://github.com/google/fonts/tree/main/ofl/sourcesans3) with their SIL Open Font License texts.
 - `files/Shi_Qiu_CV.pdf` is the public CV. It omits experimental details of ongoing work.
-- `papers/` contains seven manuscripts selected for public release. CEU links to the [author-hosted paper](https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf) and the previously shared anonymous submission. PE-GPT 2.0 links to the demo and code.
+- `papers/` contains seven manuscripts selected for public release. CEU links to the [author-hosted paper](https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf) and the previously shared anonymous submission. The IRAI PE-GPT 2.0 entry links to a demo and code. Its separate PEAC counterpart links to IEEE Xplore. The TOIS manuscript uses the anonymous PDF.
 
 Keep source folders, transcripts, funding documents, identity documents and unrelated personal files out of this public repository. Check publication status and author order before editing a paper entry.

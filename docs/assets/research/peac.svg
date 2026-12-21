@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 348" width="600" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">PE-GPT 2.0 verification on 50 design tasks</title>
+  <desc id="desc">42 designs passed independent model checks, 41 reached verified delivery and 15 also met their efficiency targets.</desc>
+  <rect width="600" height="348" fill="white"/>
+  <g font-family="Helvetica,Arial,sans-serif" fill="#192f3e">
+    <text x="25" y="45" font-size="31" font-weight="bold">50 design tasks</text>
+    <path d="M25 66 H575" stroke="#c2d3d8" stroke-width="2"/>
+    <g font-size="26">
+      <text x="25" y="109">Passed model checks</text>
+      <text x="25" y="201">Verified delivery</text>
+      <text x="25" y="293">Also met efficiency target</text>
+    </g>
+    <g font-size="28" text-anchor="end" font-weight="bold">
+      <text x="575" y="109">42</text>
+      <text x="575" y="201">41</text>
+      <text x="575" y="293">15</text>
+    </g>
+  </g>
+  <path stroke="#e9efef" stroke-width="21" d="M25 135h550M25 227h550M25 319h550"/>
+  <path stroke="#36687c" stroke-width="21" d="M25 135h462"/>
+  <path stroke="#208384" stroke-width="21" d="M25 227h451"/>
+  <path stroke="#d49623" stroke-width="21" d="M25 319h165"/>
+</svg>

@@ -135,10 +135,29 @@ summary::-webkit-details-marker {display: none}
 summary::after {content: ''; width: .36em; height: .36em; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: translateY(-.1em) rotate(45deg)}
 details[open] summary::after {transform: translateY(.1em) rotate(225deg)}
 #design-gallery {margin-top: 24px; display: grid; grid-template-columns: repeat(3,1fr); gap: 25px 20px}
-#design-gallery img, video {aspect-ratio: 1.52; object-fit: contain; background: white; border-radius: var(--radius)}
+#design-gallery :is(img, video) {aspect-ratio: 1.52; object-fit: contain; background: white; border-radius: var(--radius)}
 figcaption, .credit {font-size: 15px; color: var(--muted); margin-top: 8px}
 .screen, .diagram {border: 1px solid var(--line); background: #fff}
 .wikis {margin-top: 34px}
+
+/* Small hardware demos. Only the covers load until someone presses play. */
+.clip {position: relative; display: block; overflow: hidden; border-radius: var(--radius); background: var(--tint)}
+.clip img {object-fit: cover; height: 100%}
+.runtime {
+  position: absolute; bottom: 10px; left: 10px; padding: 4px 9px;
+  display: flex; align-items: center; gap: 7px; border-radius: 4px;
+  background: rgb(12 24 31 / .86); color: white; font-size: 14px;
+  line-height: 1.25; font-weight: 550; font-variant-numeric: tabular-nums;
+}
+.runtime::before {content: ''; border: 5px solid transparent; border-left: 8px solid #fff; border-right: 0}
+.clip:is(:hover,:focus-visible) .runtime {background: #006572}
+.bench-grid {display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px}
+.bench-grid .clip {aspect-ratio: 1.56}
+.bench-grid h4 {font-size: 19px; font-weight: 620; margin: 12px 0 5px; line-height: 1.25}
+.bench-grid p {font-size: 16.5px; line-height: 1.42}
+#fingerprint img {object-position: 50% 52%}
+#line-follower img {object-position: 50% 13%}
+#nfc img {object-position: 43% 50%}
 
 /* Papers */
 .filters {display: flex; gap: 19px; font-size: 16px; font-weight: 550}
@@ -167,11 +186,15 @@ dialog::backdrop {background: rgb(7 17 24 / .82)}
 body:has(dialog[open]) {overflow: hidden}
 .viewer-inner {position: relative}
 .viewer-inner > img {width: auto; max-width: 100%; max-height: 76dvh; margin: auto; object-fit: contain}
+.viewer-inner > video {width: min(90vw, 880px, 74dvh * var(--ratio)); max-height: 74dvh; aspect-ratio: var(--ratio); margin: auto; background: #101b23}
+.viewer-inner:has(video:not([hidden])) {width: min(93vw, max(390px, min(880px, 74dvh * var(--ratio))))}
+.viewer-inner:has(video:not([hidden])) .viewer-info {padding: 12px 9px}
+.viewer-inner:has(video:not([hidden])) .viewer-info p {line-height: 1.35}
 .viewer-info {display: flex; align-items: center; justify-content: center; padding: 8px; gap: 12px}
 .viewer-info p {font-size: 16px; text-align: center; max-width: 66ch; margin-inline: auto}
 dialog button {font-size: 25px; line-height: 1; min-width: 42px; height: 42px; border-radius: 50%}
 dialog button:hover {background: var(--tint)}
-.close {position: absolute; right: 8px; top: 8px; background: var(--page); box-shadow: 0 0 0 1px var(--line)}
+.close {position: absolute; z-index: 1; right: 8px; top: 8px; background: var(--page); box-shadow: 0 0 0 1px var(--line)}
 
 @media (prefers-reduced-motion: no-preference) {
   html {scroll-behavior: smooth}
@@ -219,6 +242,12 @@ dialog button:hover {background: var(--tint)}
   .photo {aspect-ratio: 1.58}
   .pair .photo {aspect-ratio: .80}
   .pair, #design-gallery {min-width: 0}
+  .bench-grid {grid-template-columns: 1fr; gap: 22px}
+  .bench-grid article {display: grid; grid-template-columns: 34% 1fr; column-gap: 16px; align-items: start}
+  .bench-grid .clip {grid-row: span 2; aspect-ratio: 1.13}
+  .bench-grid h4 {margin: 0 0 5px}
+  .bench-grid p {align-self: start; font-size: 16px}
+  .runtime {left: 6px; bottom: 6px; padding: 4px 7px; font-size: 13px}
   .plans summary {margin-left: 0}
   #design-gallery {grid-template-columns: repeat(2,1fr); gap: 20px 12px}
   .filters {font-size: 15px; gap: 14px}
@@ -228,6 +257,10 @@ dialog button:hover {background: var(--tint)}
   footer {font-size: 15px; gap: 12px; flex-wrap: wrap}
 }
 @media (max-width: 545px) {
+  .bench-grid .clip {aspect-ratio: .98}
+  .bench-grid article {column-gap: 13px; grid-template-rows: auto 1fr}
+  .bench-grid h4 {font-size: 18px}
+  .bench-grid p {font-size: 15.5px}
   .wide {display: none}
   .short {display: inline}
   .home img {width: clamp(38px, 12vw, 54px)}
@@ -273,7 +306,7 @@ dialog button:hover {background: var(--tint)}
 }
 @media print {
   :root, :root[data-theme] {--page: white; --ink: black; --text: black; --line: #aaa; --link: #165866; --muted: #444}
-  .mast, .filters, .plans, dialog, footer {display: none !important}
+  .mast, .filters, .plans, .runtime, dialog, footer {display: none !important}
   .wrap {width: 100%}
   #about {padding-top: 0}
   .paper[hidden] {display: grid !important}
