@@ -102,6 +102,7 @@ section > h2::after, .section-title::before {
   content: ''; height: 1px; flex: 1; background: var(--line); margin-bottom: .12em;
 }
 .section-title h2 {order: -1}
+.hardware-cv {display: none}
 .build, .paper {display: grid; grid-template-columns: 33% 1fr; column-gap: var(--gap); align-items: center}
 .build + .build {margin-top: 40px}
 .byline {display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: baseline; justify-content: space-between}
@@ -164,6 +165,7 @@ figcaption, .credit {font-size: 15px; color: var(--muted); margin-top: 8px}
 .history > div + div {margin-top: 16px}
 .history dt {color: var(--muted); font-size: 16px; font-variant-numeric: tabular-nums}
 .history dd {line-height: 1.45}
+.history dd p {margin-top: 5px; max-width: 68ch; font-size: 17px}
 .awards > div + div {margin-top: 6px}
 footer {border-top: 1px solid var(--line); color:var(--muted); display: flex; align-items: baseline; gap: 20px; font-size: 16px; padding-block: 24px 40px}
 footer span {margin-right: auto}
@@ -196,6 +198,9 @@ dialog button:hover {background: var(--tint)}
 @media (max-width: 880px) {
   #about {column-gap: 34px; grid-template-columns: 1fr 27%; padding: 42px 0}
   .home span {display: none}
+  .hardware-cv {display: inline-flex; align-items: baseline; font-size: 16px; font-weight: 560; padding-block: 5px}
+  /* Keep the shortcut out of the way while the CV link in About is in view. */
+  .mast:has(a[href="#about"][aria-current]) + main .hardware-cv:not(:focus) {display: none}
   .intro, body {font-size: 17px}
   .mast-inner {gap: 18px}
   .history > div {grid-template-columns: 170px 1fr; gap: 15px}
@@ -297,7 +302,7 @@ dialog button:hover {background: var(--tint)}
 }
 @media print {
   :root {color-scheme: light; --page: white; --ink: black; --text: black; --line: #aaa; --link: #165866; --muted: #444}
-  .mast, .filters, .plans, .runtime, dialog, footer {display: none !important}
+  .mast, .filters, .hardware-cv, .plans, .runtime, dialog, footer {display: none !important}
   .wrap {width: 100%}
   #about {padding-top: 0}
   .paper[hidden] {display: grid !important}

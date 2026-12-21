@@ -20,8 +20,8 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=sq1" sizes="180x180">
   <link rel="preload" href="assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/style.css?v=logos1">
-  <script src="assets/site.js?v=sq1" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=field1">
+  <script src="assets/site.js?v=field1" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -46,8 +46,8 @@
       </a>
       <div class="intro">
         <p>I’m a master’s student in computer science at <a href="https://cs.nyu.edu/">NYU&nbsp;Courant</a>. I studied electrical engineering at <a href="https://www.xjtlu.edu.cn/en">XJTLU</a> in Suzhou.</p>
-        <p>I’m interested in <strong>field robotics and environmental sensing</strong>. I’d like to build instruments for robots that collect data at sea and on farms. Lately I’ve been thinking about where to put a reading on a map if the robot travels several meters before its sensor responds.</p>
-        <p>My <a href="#publications">machine learning research</a> so far has focused on recommender systems and power electronics. I plan to apply to PhD programs starting in fall 2028.</p>
+        <p>I’m interested in <strong>field robotics and environmental sensing</strong>. I’d love to build sensors for robots and spend as much time testing them out on the water or on a farm as I do at the workbench.</p>
+        <p>I’ve worked on <a href="#publications">machine learning</a> for recommender systems and power electronics. I now lead a small <a href="#uga">multi-agent safety project</a> with Prof. Zhen Xiang at the University of Georgia. I plan to apply to PhD programs for fall 2028.</p>
       </div>
       <div class="contacts">
         <a href="mailto:sq2335@nyu.edu">sq2335@nyu.edu</a>
@@ -58,39 +58,42 @@
     </section>
 
     <section id="built" aria-labelledby="hardware-heading">
-      <h2 id="hardware-heading">Hardware</h2>
+      <div class="section-title">
+        <h2 id="hardware-heading">Hardware</h2>
+        <a class="hardware-cv" href="files/Shi_Qiu_CV.pdf?v=20261221b" type="application/pdf">Shi Qiu’s CV<span class="out" aria-hidden="true">↗</span></a>
+      </div>
       <article id="wastewater" class="build" data-gallery>
         <a class="photo" href="assets/igem-prototypes.jpg" data-view aria-label="Enlarge the iGEM prototypes">
           <img src="assets/igem-prototypes.jpg" width="1448" height="1086" alt="The 3D-printed housings, Arduino and wiring on my desk" decoding="async">
         </a>
         <div class="build-text">
           <div class="byline"><h3>Ion sensing for water treatment</h3><span>iGEM · 2023</span></div>
-          <p>I taught myself SolidWorks to build these two pink prototypes for our iGEM team. In my first design, water passed through the filter once. By the third, I’d worked out how to circulate it back through the filter.</p>
-          <p>I 3D-printed the parts and worked on the Arduino code that controlled when to release the water based on ion sensor readings.</p>
-          <div class="links"><a href="https://2023.igem.wiki/xjtlu-china/hardware.html">Design notes</a><a href="assets/igem-prototypes.jpg">Workbench photo</a></div>
+          <p>I taught myself SolidWorks to build these two pink prototypes for our iGEM team. In my first design, water passed through the filter just once. By the third, I’d added a loop to keep the water in contact with the filter longer.</p>
+          <p>I 3D-printed the parts and helped program the Arduino to release water when the ion sensor reading fell below a set threshold.</p>
+          <div class="links"><a href="assets/hardware/hardware8.jpg" data-preview="team-prototype">Annotated setup</a><a href="https://2023.igem.wiki/xjtlu-china/hardware.html">Team design notes</a></div>
         </div>
         <details class="plans" id="drawings">
-          <summary>Drawings and CAD animations</summary>
+          <summary>Photos, drawings and CAD animations</summary>
           <div id="design-gallery">
+            <figure><a id="team-prototype" data-view href="assets/hardware/hardware8.jpg"><img src="assets/hardware/hardware8.jpg" alt="Our team’s prototype with arrows marking the water inlet, outlet and both directions of rotation" loading="lazy"></a><figcaption>Our team’s prototype. The yellow arrow marks the inlet and the blue arrow marks the outlet.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware3.jpg"><img src="assets/hardware/hardware3.jpg" alt="Third design showing the path water takes back through the filter" loading="lazy"></a><figcaption>Version 3. Water circulates back through the filter.</figcaption></figure>
+            <figure><a data-view href="assets/hardware/hardware-12.jpg"><img src="assets/hardware/hardware-12.jpg" alt="The printed inner structure of the filter standing on a workbench" loading="lazy"></a><figcaption>The inner structure before assembly.</figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware1.jpg"><img src="assets/hardware/hardware1.jpg" alt="First version flow-through column CAD drawing" loading="lazy"></a><figcaption>Version 1. Flow-through column.</figcaption></figure>
             <figure><video controls muted loop playsinline preload="none" poster="assets/hardware/hardware-for-heavy-metal-poster.jpg" aria-label="Heavy-metal adsorption device animation"><source src="assets/hardware/hardware-for-heavy-metal.mp4" type="video/mp4"></video><figcaption>Initial device animation. <a href="assets/hardware/hardware-for-heavy-metal.gif">Original GIF</a></figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware2.jpg"><img src="assets/hardware/hardware2.jpg" alt="Second version device cross-section and dimensions" loading="lazy"></a><figcaption>Version 2. Cross-section and dimensions.</figcaption></figure>
-            <figure><a data-view href="assets/hardware/hardware3.jpg"><img src="assets/hardware/hardware3.jpg" alt="Third iteration CAD drawing showing the internal circulation path" loading="lazy"></a><figcaption>Version 3. Internal circulation design.</figcaption></figure>
-            <figure><a data-view href="assets/hardware/hardware-12.jpg"><img src="assets/hardware/hardware-12.jpg" alt="Fabricated internal prototype structure" loading="lazy"></a><figcaption>Internal prototype structure.</figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware4.jpg"><img src="assets/hardware/hardware4.jpg" alt="Silver-ion device sensor and motor design" loading="lazy"></a><figcaption>Silver-ion device. Sensors and motor.</figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware5.jpg"><img src="assets/hardware/hardware5.jpg" alt="Silver-ion device assembly design" loading="lazy"></a><figcaption>Assembly design.</figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware6.jpg"><img src="assets/hardware/hardware6.jpg" alt="Adsorption carrier design" loading="lazy"></a><figcaption>Adsorption carrier.</figcaption></figure>
             <figure><video controls muted loop playsinline preload="none" poster="assets/hardware/hardware-10-poster.jpg" aria-label="Silver-ion device internal CAD animation"><source src="assets/hardware/hardware-10.mp4" type="video/mp4"></video><figcaption>Internal assembly animation. <a href="assets/hardware/hardware-10.gif">Original GIF</a></figcaption></figure>
             <figure><a data-view href="assets/hardware/hardware7.jpg"><img src="assets/hardware/hardware7.jpg" alt="Silver-ion recovery hardware model" loading="lazy"></a><figcaption>Silver-ion recovery model.</figcaption></figure>
             <figure><video controls loop muted playsinline preload="none" poster="assets/hardware/hardware9-poster.jpg" aria-label="Silver-ion device CAD animation"><source src="assets/hardware/hardware9.mp4" type="video/mp4"></video><figcaption>Silver-ion recovery device. CAD animation.</figcaption></figure>
-            <figure><a data-view href="assets/hardware/hardware8.jpg"><img src="assets/hardware/hardware8.jpg" alt="Annotated device photograph showing the water inlet, outlet and electrode" loading="lazy"></a><figcaption>Water inlet, outlet and electrode.</figcaption></figure>
           </div>
           <p class="credit">Drawings, lab photos and animations by <a href="https://2023.igem.wiki/xjtlu-china/hardware.html">XJTLU-China 2023</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
         </details>
       </article>
       <article id="gantry" class="build" data-gallery>
         <div class="pair">
-          <a class="photo clip" href="assets/bench/homing.mp4" data-clip="Homing test" data-note="I’m testing how the stepper motors bring the gantry back to its home position." aria-label="Play the gantry homing test, 10 seconds">
+          <a class="photo clip" id="homing" href="assets/bench/homing.mp4" data-clip="Homing test" data-note="I’m testing how the stepper motors bring the gantry back to its home position." aria-label="Play the gantry homing test, 10 seconds">
             <img src="assets/bench/homing.jpg" width="544" height="704" loading="lazy" alt="The gantry carriage on its rails inside the yellow safety enclosure">
             <span class="runtime" aria-hidden="true">0:10</span>
           </a>
@@ -100,7 +103,7 @@
           <div class="byline"><h3>Pick-and-place gantry</h3><span>2025</span></div>
           <p>We kept blowing fuses. The Arduino Mega driving the stepper motors ran at 5 V, but the B&amp;R controller for the pneumatic arm ran at 24 V.</p>
           <p>I wired a relay between the two controllers. The Arduino could then signal the arm to pick up a part without exposing the 5 V circuit to 24 V.</p>
-          <div class="links"><a href="assets/bench/homing.mp4" data-play="homing">Watch homing test</a><a href="assets/br-gantry.jpg">Gantry photo</a><a href="assets/br-controls.jpg">Control cabinet</a></div>
+          <div class="links"><a href="assets/bench/homing.mp4" data-preview="homing">Watch homing test</a><a href="assets/br-gantry.jpg">Gantry photo</a><a href="assets/br-controls.jpg">Control cabinet</a></div>
         </div>
       </article>
       <div id="workbench">
@@ -151,17 +154,17 @@
             <p class="venue">IEEE IRAI 2026 · Accepted · IEEE IES SYPA Travel Award</p>
             <h4 class="paper-title"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">PE-GPT 2.0: A Trustworthy Multi-Agent Design Framework for Power Converters</a></h4>
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li</p>
-            <p class="summary">I built the checks for component ratings and the PLECS simulation step in our converter design workflow.</p>
+            <p class="summary">I wrote the checks for component ratings and connected our design tool to PLECS so we could test proposed circuits in simulation.</p>
             <div class="links"><a href="https://www.youtube.com/watch?v=JzlFLe246RY">Video</a><a href="https://github.com/spongelovesorange/PE-GPT-2.0">Code</a></div>
           </div>
         </article>
-        <article class="paper" id="peac">
+        <article class="paper more-paper" id="peac">
           <a class="diagram" data-view href="assets/research/peac.svg" aria-label="Enlarge the results for 50 flyback design tasks"><img alt="On 50 design tasks, 42 candidates passed model checks, 41 reached verified delivery and 15 also met their efficiency targets." width="600" height="348" loading="lazy" src="assets/research/peac.svg"></a>
           <div class="paper-info">
             <p class="venue">IEEE PEAC 2026 · pp. 1763–1768</p>
             <h4 class="paper-title"><a href="https://ieeexplore.ieee.org/abstract/document/11827955">PE-GPT 2.0: A Multiagent System for Flyback Converter Design</a></h4>
             <p class="authors">Jingzhou Ding, <strong>Shi Qiu</strong>, Fanfan Lin</p>
-            <p class="summary">We tested whether eight agents could work together to design a flyback converter and revise it when calculations or simulations exposed a problem.</p>
+            <p class="summary">Across 50 tasks, our system delivered 41 verified designs. Only 15 of those also met their efficiency targets.</p>
             <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/11827955">IEEE Xplore</a><a href="https://doi.org/10.1109/PEAC70599.2026.11827955">DOI</a></div>
           </div>
         </article>
@@ -171,7 +174,7 @@
             <p class="venue">IEEE ICDM 2026 · Accepted</p>
             <h4 class="paper-title"><a href="https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf">Explain, Then Forget: Recommendation Unlearning under Asymmetric Access Constraint</a></h4>
             <p class="authors">Haichao Zhang, Chong Zhang, Wen Wang, <strong>Shi Qiu</strong>, Peiyu Hu, Jia Wang</p>
-            <p class="summary">We study how to remove the influence of a user’s data when we can query a recommender but can’t inspect its weights.</p>
+            <p class="summary">We could query the recommender but couldn’t change its weights. I helped design a way to remove a past click’s influence on the rankings and ran all the experiments.</p>
             <div class="links"><a href="https://zhanghaichao.loc.cc/CEU/static/files/ceu-icdm-2026.pdf">Paper</a><a href="papers/ceu-explain-then-forget.pdf">Submitted PDF</a><a href="https://github.com/zhang-haichao/CEU">Code</a></div>
           </div>
         </article>
@@ -181,7 +184,7 @@
             <p class="venue">ICONIP 2026 · Accepted</p>
             <h4 class="paper-title"><a href="papers/counterfactual-support-sets.pdf">Explaining Graph Recommendations via Counterfactual Support Sets</a></h4>
             <p class="authors">Haichao Zhang, Chong Zhang, Can Wang, <strong>Shi Qiu</strong>, Jia Wang</p>
-            <p class="summary">We look for a small set of past interactions that would change a recommendation if we removed them.</p>
+            <p class="summary">We tested which past interactions actually mattered by removing them and checking whether the item still appeared in the recommendations.</p>
             <div class="links"><a href="papers/counterfactual-support-sets.pdf">PDF</a><a href="https://github.com/zhang-haichao/CoSRec">Code</a></div>
           </div>
         </article>
@@ -191,11 +194,11 @@
             <p class="venue">ICONIP 2026 · Accepted</p>
             <h4 class="paper-title"><a href="papers/topology-aware-inverse-preference-learning.pdf">Topology-Aware Inverse Preference Learning for Robust Hybrid Voting Systems</a></h4>
             <p class="authors">Can Wang, <strong>Shi Qiu</strong>, Haichao Zhang</p>
-            <p class="summary">We study how to infer audience preferences from the results of competitions that combine expert scores and public votes.</p>
+            <p class="summary">We studied how much a contestant’s elimination reveals about audience preferences when the vote counts are hidden.</p>
             <div class="links"><a href="papers/topology-aware-inverse-preference-learning.pdf">PDF</a><a href="https://github.com/canwang217/Topology-Aware-Inverse-Preference-Learning">Code</a></div>
           </div>
         </article>
-        <article class="paper" id="retrieval">
+        <article class="paper more-paper" id="retrieval">
           <a class="diagram" data-view href="assets/research/cragru.png" aria-label="Enlarge CRAGRU figure"><img src="assets/research/cragru.png" alt="Retrieval, filtering and generation in the CRAGRU model" width="835" height="620" loading="lazy"></a>
           <div class="paper-info">
             <p class="venue">IEEE ICDM 2025</p>
@@ -214,7 +217,7 @@
             <p class="venue">ACM TOIS · Under review</p>
             <h4 class="paper-title"><a href="papers/distilled-prompt-unlearning.pdf">Distilled Prompt Tuning for Efficient GNN-based Recommendation Unlearning</a></h4>
             <p class="authors">Haichao Zhang, <strong>Shi Qiu</strong>, Hao Chen, Dongxiao Hu, Chong Zhang, Elliott Wen, Jia Wang</p>
-            <p class="summary">I compared prompt tuning with retraining a graph recommender after removing selected interactions.</p>
+            <p class="summary">I timed two ways of removing the influence of selected ratings on MovieLens-1M. One retrains LightGCN. The other keeps its weights fixed and tunes a small set of prompts.</p>
             <div class="links"><a href="papers/distilled-prompt-unlearning.pdf">Anonymous manuscript (PDF)</a><a href="https://github.com/zhang-haichao/Prompt-Unlearning">Code</a></div>
           </div>
         </article>
@@ -224,17 +227,17 @@
             <p class="venue">Preprint · 2026 · * Equal contribution</p>
             <h4 class="paper-title"><a href="papers/powerfix.pdf">PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design</a></h4>
             <p class="authors">Can Wang*, <strong>Shi Qiu*</strong>, Fanfan Lin</p>
-            <p class="summary">When a simulated converter fails, PowerFix proposes a change and checks whether it broke anything else.</p>
+            <p class="summary">I co-developed PowerFix to repair circuits that fail in simulation. It tests each proposed change against the full set of design requirements before keeping it.</p>
             <div class="links"><a href="papers/powerfix.pdf">PDF</a><a href="https://arxiv.org/abs/2611.33712">arXiv</a><a href="https://github.com/spongelovesorange/PowerFix">Code</a><a href="https://openreview.net/forum?id=22osZ1WNTX">OpenReview</a></div>
           </div>
         </article>
-        <article class="paper" id="pe-bench">
+        <article class="paper more-paper" id="pe-bench">
           <a class="diagram" data-view href="assets/research/pe-bench.webp" aria-label="Enlarge PE-Bench comparison of static, simulation-only, and domain-specific evaluation"><img alt="PE-Bench comparison of static, simulation-only, and domain-specific evaluation" height="495" loading="lazy" src="assets/research/pe-bench.webp" width="1005"/></a>
           <div class="paper-info">
             <p class="venue">Manuscript · 2026</p>
             <h4 class="paper-title"><a href="papers/pe-bench.pdf">PE-Bench: A Benchmark for Evaluating Agent-Based Power Electronics Design Systems</a></h4>
             <p class="authors"><strong>Shi Qiu</strong>, Fanfan Lin, Xinze Li, Kezhi Mao, Junhua Liu</p>
-            <p class="summary">We check whether a converter design runs in simulation and whether it meets the original specifications.</p>
+            <p class="summary">A circuit can run in simulation and still miss its design targets. Our benchmark checks both across 78 tasks and five types of power converters.</p>
             <div class="links"><a href="papers/pe-bench.pdf">PDF</a><a href="https://github.com/spongelovesorange/PE-Bench">Code</a><a href="https://openreview.net/forum?id=fXrhGKmjPn">OpenReview</a></div>
           </div>
         </article>
@@ -275,7 +278,12 @@
       </dl>
       <h3 class="subsection">Research and industry</h3>
       <dl class="history">
-        <div><dt>Sep 2026 – present</dt><dd><strong>University of Georgia</strong> · Remote<br>Research assistant with Prof. Zhen Xiang on multi-agent safety</dd></div>
+        <div id="uga">
+          <dt>Sep 2026 – present</dt>
+          <dd><strong>University of Georgia</strong> · Remote<br>Research assistant with Prof. Zhen Xiang
+            <p>I lead a small team studying how one agent’s actions can make another agent’s next step unsafe. I designed the evaluation tasks and wrote the software that runs and scores our experiments.</p>
+          </dd>
+        </div>
         <div><dt>Feb – Oct 2026</dt><dd><strong>Zhejiang University, ZJU-UIUC Institute</strong><br>Research assistant with Prof. Fanfan Lin on power electronics</dd></div>
         <div><dt>Apr 2025 – Aug 2026</dt><dd><strong>Xi’an Jiaotong-Liverpool University</strong><br>Recommendation unlearning with Prof. Jia Wang</dd></div>
         <div><dt>Jun – Nov 2025</dt><dd><strong>Microsoft China</strong><br>Artificial Intelligence Engineer Intern</dd></div>

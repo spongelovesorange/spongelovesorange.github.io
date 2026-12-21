@@ -111,11 +111,10 @@
     }
     previous.hidden = next.hidden = group.length === 1
   }
-  document.querySelectorAll('[data-view], .portrait, [data-clip], [data-play]').forEach(trigger => {
+  document.querySelectorAll('[data-view], .portrait, [data-clip], [data-preview]').forEach(trigger => {
     trigger.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
-      const link = trigger.hasAttribute('data-play')
-        ? trigger.closest('article').querySelector('[data-clip]') : trigger
+      const link = trigger.dataset.preview ? document.getElementById(trigger.dataset.preview) : trigger
       if (!link) return
       event.preventDefault()
       const gallery = link.closest('[data-gallery], .papers')
